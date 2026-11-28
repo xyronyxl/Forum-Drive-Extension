@@ -1,1 +1,1 @@
-Resource Aut Soloty
+Resource Autt Soloty
